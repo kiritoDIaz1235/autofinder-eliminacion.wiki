@@ -5,14 +5,7 @@
   <meta charset="utf-8">
   <title>Solicitud de eliminación de cuenta y datos – AutoFinder</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;margin:24px;max-width:880px}
-    h1{font-size:1.6rem;margin:0 0 12px}
-    h2{font-size:1.2rem;margin-top:28px}
-    code, .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
-    ul{margin-left:18px}
-    .muted{color:#555}
-  </style>
+  
 </head>
 <body>
   <h1>Solicitud de eliminación de cuenta y datos – AutoFinder</h1>
