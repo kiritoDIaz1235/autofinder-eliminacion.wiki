@@ -51,5 +51,3 @@
 
   <h2>Seguridad</h2>
   <p>Aplicamos medidas razonables de seguridad, incluyendo cifrado en tránsito y verificación de integridad de la app.</p>
-
-  <h2>Cambios
