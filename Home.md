@@ -3,7 +3,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Solicitud de eliminación de cuenta y datos – AutoFinder</title>
+  
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
 </head>
