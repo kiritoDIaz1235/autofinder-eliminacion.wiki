@@ -48,7 +48,7 @@
   </ul>
 
   <h2>Contacto</h2>
-  <p>Para cualquier consulta sobre privacidad o estado de tu solicitud, escribe a <a href="mailto:carlosdiasaravena@gmail.com">carlosdiasaravena@gmail.com</a>.</p>
+  <p>Para cualquier consulta sobre privacidad o estado de tu solicitud, escribe a <a href="mailto:desarrolladoratofinder@gmail.com">desarrolladoratofinder@gmail.com</a>.</p>
 
   <p class="muted">Última actualización: 19 ago 2025</p>
 </body>
