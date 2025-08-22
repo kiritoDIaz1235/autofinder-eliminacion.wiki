@@ -2,19 +2,12 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Política de Privacidad – AutoFinder</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <style>
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6;margin:24px;max-width:880px}
-    h1{font-size:1.7rem;margin:0 0 12px}
-    h2{font-size:1.2rem;margin-top:28px}
-    ul{margin-left:18px}
-    .muted{color:#555}
-  </style>
+  
 </head>
 <body>
   <h1>Política de Privacidad – AutoFinder</h1>
-  <p class="muted">Desarrollador: Carlos Aravena – Contacto: <a href="mailto:carlosdiasaravena@gmail.com">carlosdiasaravena@gmail.com</a></p>
+  <p class="muted">Desarrollador: Carlos Aravena – Contacto: <a href="mailto:desarrolladoratofinder@gmail.com">desarrolladoratofinder@gmail.com</a></p>
 
   <p>Esta Política describe cómo AutoFinder (en adelante, “la App”) recopila, usa y protege tus datos personales.</p>
 
@@ -48,7 +41,7 @@
   </ul>
 
   <h2>Tus derechos</h2>
-  <p>Puedes solicitar acceso, rectificación o eliminación de tus datos. Para eliminar tu cuenta y datos, sigue las instrucciones en nuestra <a href="URL_ELIMINACION_CUENTA" target="_blank" rel="noopener">página de eliminación de cuenta</a> o escribe a <a href="mailto:carlosdiasaravena@gmail.com">carlosdiasaravena@gmail.com</a>.</p>
+  <p>Puedes solicitar acceso, rectificación o eliminación de tus datos. Para eliminar tu cuenta y datos, sigue las instrucciones en nuestra <a href="URL_ELIMINACION_CUENTA" target="_blank" rel="noopener">página de eliminación de cuenta</a> o escribe a <a href="mailto:desarrolladoratofinder@gmail.com">desarrolladoratofinder@gmail.com</a>.</p>
 
   <h2>Menores de edad</h2>
   <p>La App no está dirigida a menores de 13 años. Si crees que un menor nos ha proporcionado datos, contacta para eliminarlos.</p>
