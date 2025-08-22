@@ -14,7 +14,7 @@
   <p>Esta página explica cómo puedes solicitar la eliminación de tu <strong>cuenta de AutoFinder</strong> y de los <strong>datos personales asociados</strong>, conforme a las políticas de Google Play y la normativa aplicable.</p>
 
   <h2>Cómo solicitar la eliminación</h2>
-  <p>Envía un correo a <a href="mailto:carlosdiasaravena@gmail.com">carlosdiasaravena@gmail.com</a> con el asunto <span class="mono">Solicitud de eliminación de cuenta – AutoFinder</span> incluyendo:</p>
+  <p>Envía un correo a <a href="mailto:desarrolladoratofinder@gmail.com">desarrolladoratofinder@gmail.com</a> con el asunto <span class="mono">Solicitud de eliminación de cuenta – AutoFinder</span> incluyendo:</p>
   <ul>
     <li>Tu <strong>correo registrado</strong> en AutoFinder.</li>
     <li>Opcional: tu <strong>ID de usuario (UID)</strong> si lo conoces.</li>
