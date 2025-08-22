@@ -41,7 +41,7 @@
   </ul>
 
   <h2>Tus derechos</h2>
-  <p>Puedes solicitar acceso, rectificación o eliminación de tus datos. Para eliminar tu cuenta y datos, sigue las instrucciones en nuestra <a href="URL_ELIMINACION_CUENTA" target="_blank" rel="noopener">página de eliminación de cuenta</a> o escribe a <a href="mailto:desarrolladoratofinder@gmail.com">desarrolladoratofinder@gmail.com</a>.</p>
+  <p>Puedes solicitar acceso, rectificación o eliminación de tus datos. Para eliminar tu cuenta y datos, sigue las instrucciones en nuestra <a href="[URL_ELIMINACION_CUENTA](https://github.com/kiritoDIaz1235/autofinder-eliminacion/wiki#solicitud-de-eliminaci%C3%B3n-de-cuenta-y-datos--autofinder)" target="_blank" rel="noopener">página de eliminación de cuenta</a> o escribe a <a href="mailto:desarrolladoratofinder@gmail.com">desarrolladoratofinder@gmail.com</a>.</p>
 
   <h2>Menores de edad</h2>
   <p>La App no está dirigida a menores de 13 años. Si crees que un menor nos ha proporcionado datos, contacta para eliminarlos.</p>
